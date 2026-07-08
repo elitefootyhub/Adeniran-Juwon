@@ -1,0 +1,282 @@
+</<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adeniran Juwon</title>
+    <!-- Font Awesome for Social Media & Resume Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Base Reset & Typography */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f7;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: #aaaaaa;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ffffff;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Hero Section Split Layout */
+        .hero-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 60px;
+            align-items: center;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #111111;
+        }
+
+        .hero-text h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #222222;
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.1rem;
+            color: #666666;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 1rem;
+            color: #555555;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        /* Action Row: Resume & Socials */
+        .action-row {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .btn-resume {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border: 1px solid #999999;
+            background-color: transparent;
+            color: #444444;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-resume:hover {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            border-color: #1a1a1a;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-icons a {
+            font-size: 1.3rem;
+            transition: transform 0.2s ease, color 0.3s ease;
+        }
+
+        /* Matching Specific Brand Colors from Image hints */
+        .social-icons a.whatsapp { color: #25D366; }
+        .social-icons a.email { color: #ea4335; }
+        .social-icons a.twitter { color: #1DA1F2; }
+        .social-icons a.github { color: #24292e; }
+
+        .social-icons a:hover {
+            transform: translateY(-3px);
+            opacity: 0.8;
+        }
+
+        /* Right Content Area / Image Reference Place */
+        .hero-visual {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .portfolio-snapshot {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* About Section */
+        .about-section {
+            border-top: 1px solid #dddddd;
+            padding-top: 40px;
+            text-align: center;
+        }
+
+        .about-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            color: #111111;
+            font-weight: 600;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .about-content p {
+            font-size: 1rem;
+            color: #444444;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* Responsive Breakpoint */
+        @media (max-width: 768px) {
+            header {
+                padding: 15px 5%;
+            }
+            .hero-section {
+                flex-direction: column;
+            }
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <a href="#" class="logo">Juwon.dev</a>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Portfolios</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Layout Area -->
+    <main class="container">
+        
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-text">
+                <h1>Hey There !</h1>
+                <h3>I'm AdeniranJuwon</h3>
+                <div class="subtitle">A Frontend Developer</div>
+                <p>
+                    Also a Graduate of Computer Science with frontend developing skills and a 
+                    well structured UI/UX skills, which has given me the opportunity to meet and 
+                    interact with both group of persons and individuals and also know how to 
+                    strategize to meet both organizational and clients satisfaction!!!!
+                </p>
+                
+                <!-- Buttons and Social Icons Row -->
+                <div class="action-row">
+                    <a href="#" class="btn-resume">
+                        Resume <i class="fa-solid fa-download"></i>
+                    </a>
+                    <div class="social-icons">
+                        <a href="#" class="whatsapp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" class="email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="#" class="twitter" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="github" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual Display Side holding your source reference -->
+            <div class="hero-visual">
+                <img src="WhatsApp Image 2026-07-03 at 13.14.18.jpeg" alt="Adwniran Jesujuwon Portfolio Visual Workspace" class="portfolio-snapshot">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section">
+            <h2>About</h2>
+            <div class="about-content">
+                <p>
+                    Juwon is an Computer Science degree holder in Computer Science with frontend developing skills and a well structured ui/ux skills. which has given me the opportunity to meet and interact with both group of persons and individuals, and also know how to strategize to meet both the organization and clients satisfaction,
+                </p>
+                <p>
+                    also an highly analytical team player and excellent multitasking abilities and a flexible approach to managing competing priorities, energetic, reliable and goal oriented, Enthusiastic about learning more and building a solid career foundation in business analysis to make positive real world contribution to business success.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>>
